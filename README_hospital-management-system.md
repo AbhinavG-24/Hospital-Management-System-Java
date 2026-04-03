@@ -262,4 +262,4 @@ System.out.println("Total Bill: " + b.total());
 
 ---
 
-*Built with ❤️ · Object Oriented Programming with Java · B.Tech CSE Semester III*
+*Built with ❤️ · Object Oriented Programming with Java 
